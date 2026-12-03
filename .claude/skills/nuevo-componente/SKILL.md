@@ -25,7 +25,7 @@ para y pregunta antes de escribir el comportamiento a mano.
   `etiquetaOculta`. Sin nombre no se da por terminado.
 - Solo tokens de `src/tokens.css`. Los estados, con `data-hovered`,
   `data-focus-visible`, `data-selected` y `data-disabled`.
-- El foco se ve siempre: `outline: var(--anillo-foco)`.
+- El foco se ve siempre: `outline: var(--focus-width) solid var(--color-focus)`.
 
 ## 4. Regístrala
 
