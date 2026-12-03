@@ -83,7 +83,7 @@ Con Figma:
 ```text
 Monta la pantalla «Tu cesta · vacía» de este Figma con los componentes
 de src/ui:
-ENLACE-AL-FRAME
+https://www.figma.com/design/cG4LQeErHQzHR46VSAhTt2?node-id=282-428
 ```
 
 Qué mirar: no adivina las propiedades, las consulta. Y usa los mismos tokens
