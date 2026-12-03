@@ -7,7 +7,7 @@ export default function App() {
       <p>Las piezas del sistema. Pruébalas solo con el teclado.</p>
 
       <h2>Botón</h2>
-      <p style={{ display: 'flex', gap: 'var(--espacio-3)', flexWrap: 'wrap' }}>
+      <p style={{ display: 'flex', gap: 'var(--space-2)', flexWrap: 'wrap' }}>
         <Boton>Comprar</Boton>
         <Boton variante="secundario">Seguir mirando</Boton>
         <Boton variante="peligro">Quitar</Boton>
