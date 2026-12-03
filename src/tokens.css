@@ -1,41 +1,59 @@
-/* Tokens de Arte Norte. Son la única fuente de colores y medidas. */
+/*
+ * Tokens de Arte Norte. Salen de las variables de Figma (colecciones Paleta,
+ * Roles y Medidas) y tienen el mismo nombre que allí.
+ * Los componentes usan los roles, nunca la paleta.
+ */
 :root {
-  /* Color */
-  --color-fondo: #fbf7f1;
-  --color-superficie: #ffffff;
-  --color-texto: #1d1b19;
-  --color-texto-suave: #5c554e;
-  --color-borde: #8a8178;
-  --color-marca: #9a3412;
-  --color-marca-fuerte: #7c2d12;
-  --color-sobre-marca: #ffffff;
-  --color-peligro: #b3261e;
-  --color-sobre-peligro: #ffffff;
-  --color-foco: #1d4ed8;
-  --color-velo: rgb(29 27 25 / 0.55);
+  /* Paleta: colores de la marca. */
+  --blanco: #ffffff;
+  --crema-100: #f6f0e2;
+  --gris-400: #8c8c8c;
+  --gris-600: #595959;
+  --tinta-900: #161616;
+  --teja-500: #c8553d;
+  --teja-700: #a63d2a;
+  --rojo-700: #b42318;
+  --rojo-100: #fdecea;
+  --verde-700: #1e6b3a;
+  --verde-100: #e6f2ea;
+
+  /* Roles: para qué sirve cada color. */
+  --color-background-page: var(--blanco); /* Fondo de todas las páginas */
+  --color-background-card: var(--crema-100); /* Fondo de tarjetas y diálogos */
+  --color-text-primary: var(--tinta-900); /* Texto principal y títulos */
+  --color-text-secondary: var(--gris-600); /* Autoría, notas */
+  --color-action: var(--tinta-900); /* Botones principales y enlaces */
+  --color-on-action: var(--blanco); /* Texto sobre color-action y color-error */
+  --color-brand: var(--teja-700); /* Detalles de marca */
+  --color-focus: var(--teja-700); /* Contorno de foco */
+  --color-border: var(--gris-600); /* Borde de campos y botones secundarios */
+  --color-error: var(--rojo-700); /* Errores y acciones que borran */
+  --color-background-error: var(--rojo-100);
+  --color-success: var(--verde-700);
+  --color-background-success: var(--verde-100);
+  --color-overlay: rgb(22 22 22 / 0.55); /* Velo detrás de un diálogo */
+
+  /* Tipografía */
+  --font-family-base: 'Inter', system-ui, sans-serif;
+  --font-size-small: 0.875rem;
+  --font-size-body: 1rem;
+  --font-size-heading-2: 1.5rem;
+  --font-size-heading-1: 2.25rem;
 
   /* Espacio */
-  --espacio-1: 0.25rem;
-  --espacio-2: 0.5rem;
-  --espacio-3: 0.75rem;
-  --espacio-4: 1rem;
-  --espacio-6: 1.5rem;
-  --espacio-8: 2rem;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
 
-  /* Forma */
-  --radio-1: 0.375rem;
-  --radio-2: 0.75rem;
-  --borde: 1px solid var(--color-borde);
-  --sombra: 0 12px 32px rgb(29 27 25 / 0.2);
+  /* Foco */
+  --focus-width: 3px;
+  --focus-offset: 2px;
 
-  /* Texto */
-  --fuente: system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --texto-s: 0.875rem;
-  --texto-m: 1rem;
-  --texto-l: 1.25rem;
-  --texto-xl: 1.75rem;
-
-  /* Interacción */
-  --alto-control: 2.75rem;
-  --anillo-foco: 3px solid var(--color-foco);
+  /* Tamaños y forma */
+  --target-min: 44px;
+  --radius-control: 6px;
+  --radius-card: 12px;
+  --shadow-dialog: 0 12px 32px rgb(22 22 22 / 0.2);
 }
