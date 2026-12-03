@@ -1,39 +1,39 @@
 .campo-cantidad {
   display: grid;
-  gap: var(--espacio-1);
+  gap: var(--space-1);
 }
 
 .campo-cantidad-etiqueta {
-  font-size: var(--texto-s);
-  color: var(--color-texto-suave);
+  font-size: var(--font-size-small);
+  color: var(--color-text-secondary);
 }
 
 .campo-cantidad-grupo {
   display: inline-flex;
-  border: var(--borde);
-  border-radius: var(--radio-1);
-  background: var(--color-superficie);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  background: var(--color-background-page);
 }
 
 .campo-cantidad-grupo[data-focus-within] {
-  outline: var(--anillo-foco);
-  outline-offset: 2px;
+  outline: var(--focus-width) solid var(--color-focus);
+  outline-offset: var(--focus-offset);
 }
 
 .campo-cantidad-boton {
-  width: var(--alto-control);
-  min-height: var(--alto-control);
+  width: var(--target-min);
+  min-height: var(--target-min);
   border: 0;
   background: transparent;
-  color: var(--color-texto);
+  color: var(--color-text-primary);
   font: inherit;
-  font-size: var(--texto-l);
+  font-size: var(--font-size-heading-2);
   cursor: pointer;
 }
 
 .campo-cantidad-boton[data-hovered],
 .campo-cantidad-boton[data-pressed] {
-  background: var(--color-fondo);
+  background: var(--color-background-card);
 }
 
 .campo-cantidad-boton[data-disabled] {
@@ -44,9 +44,9 @@
 .campo-cantidad-entrada {
   width: 3.5rem;
   border: 0;
-  border-inline: var(--borde);
+  border-inline: 1px solid var(--color-border);
   background: transparent;
-  color: var(--color-texto);
+  color: var(--color-text-primary);
   font: inherit;
   text-align: center;
   outline: none;

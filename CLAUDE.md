@@ -16,7 +16,7 @@ Tienda de arte en línea. React + Vite + React Aria Components.
   (`#fff`, `12px`) en los componentes.
 - Los estados se estilan con los atributos de React Aria (`data-hovered`,
   `data-focus-visible`, `data-disabled`), no con `:hover` ni `:focus`.
-- El foco siempre se ve: `outline: var(--anillo-foco)`.
+- El foco siempre se ve: `outline: var(--focus-width) solid var(--color-focus)`.
 
 ## Texto
 
