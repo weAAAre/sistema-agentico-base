@@ -6,20 +6,20 @@
 
 body {
   margin: 0;
-  font-family: var(--fuente);
-  font-size: var(--texto-m);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body);
   line-height: 1.5;
-  color: var(--color-texto);
-  background: var(--color-fondo);
+  color: var(--color-text-primary);
+  background: var(--color-background-page);
 }
 
 main {
   max-width: 44rem;
   margin: 0 auto;
-  padding: var(--espacio-8) var(--espacio-4);
+  padding: var(--space-5) var(--space-3);
 }
 
 h1 {
-  font-size: var(--texto-xl);
+  font-size: var(--font-size-heading-1);
   line-height: 1.2;
 }
