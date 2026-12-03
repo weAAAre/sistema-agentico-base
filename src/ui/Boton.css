@@ -1,0 +1,50 @@
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espacio-2);
+  min-height: var(--alto-control);
+  padding: 0 var(--espacio-4);
+  border: var(--borde);
+  border-radius: var(--radio-1);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.boton--principal {
+  background: var(--color-marca);
+  border-color: var(--color-marca);
+  color: var(--color-sobre-marca);
+}
+
+.boton--principal[data-hovered],
+.boton--principal[data-pressed] {
+  background: var(--color-marca-fuerte);
+}
+
+.boton--secundario {
+  background: var(--color-superficie);
+  color: var(--color-texto);
+}
+
+.boton--secundario[data-hovered],
+.boton--secundario[data-pressed] {
+  background: var(--color-fondo);
+}
+
+.boton--peligro {
+  background: var(--color-peligro);
+  border-color: var(--color-peligro);
+  color: var(--color-sobre-peligro);
+}
+
+.boton[data-focus-visible] {
+  outline: var(--anillo-foco);
+  outline-offset: 2px;
+}
+
+.boton[data-disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

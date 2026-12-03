@@ -1,0 +1,62 @@
+.campo-cantidad {
+  display: grid;
+  gap: var(--espacio-1);
+}
+
+.campo-cantidad-etiqueta {
+  font-size: var(--texto-s);
+  color: var(--color-texto-suave);
+}
+
+.campo-cantidad-grupo {
+  display: inline-flex;
+  border: var(--borde);
+  border-radius: var(--radio-1);
+  background: var(--color-superficie);
+}
+
+.campo-cantidad-grupo[data-focus-within] {
+  outline: var(--anillo-foco);
+  outline-offset: 2px;
+}
+
+.campo-cantidad-boton {
+  width: var(--alto-control);
+  min-height: var(--alto-control);
+  border: 0;
+  background: transparent;
+  color: var(--color-texto);
+  font: inherit;
+  font-size: var(--texto-l);
+  cursor: pointer;
+}
+
+.campo-cantidad-boton[data-hovered],
+.campo-cantidad-boton[data-pressed] {
+  background: var(--color-fondo);
+}
+
+.campo-cantidad-boton[data-disabled] {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.campo-cantidad-entrada {
+  width: 3.5rem;
+  border: 0;
+  border-inline: var(--borde);
+  background: transparent;
+  color: var(--color-texto);
+  font: inherit;
+  text-align: center;
+  outline: none;
+}
+
+.solo-lector {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

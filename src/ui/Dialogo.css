@@ -1,0 +1,34 @@
+.dialogo-velo {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--espacio-4);
+  background: var(--color-velo);
+}
+
+.dialogo-caja {
+  width: min(28rem, 100%);
+  border-radius: var(--radio-2);
+  background: var(--color-superficie);
+  box-shadow: var(--sombra);
+}
+
+.dialogo {
+  padding: var(--espacio-6);
+  outline: none;
+}
+
+.dialogo-titulo {
+  margin: 0 0 var(--espacio-3);
+  font-size: var(--texto-l);
+  line-height: 1.3;
+}
+
+.dialogo-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--espacio-3);
+  margin-top: var(--espacio-6);
+}
